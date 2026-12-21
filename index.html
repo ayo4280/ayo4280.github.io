@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ayodele Sodiya | Data Scientist</title>
+<meta name="description" content="Ayodele Sodiya, remote Data Scientist: credit risk, demand forecasting, NLP and customer analytics with Python, SQL and BigQuery.">
+<meta property="og:title" content="Ayodele Sodiya | Data Scientist">
+<meta property="og:description" content="Credit risk, forecasting and NLP projects with real, measured results. Open to remote roles.">
+<meta property="og:image" content="assets/img/credit-overview.jpg">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#18233F;--ink2:#3D4863;--muted:#6B7385;--paper:#F7F6F2;--card:#FFFFFF;--line:#E4E2DA;--accent:#2E7D6B;--accent2:#4FB39B;--max:1120px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;font-size:17px}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.15;letter-spacing:-.01em}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;z-index:10;background:rgba(247,246,242,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-family:"Space Grotesk",Inter,system-ui,sans-serif;font-weight:700;color:var(--ink);font-size:18px}
+.brand img{width:36px;height:36px}
+.nav ul{display:flex;gap:26px;list-style:none;font-size:15px}
+.nav ul a{color:var(--ink2)}
+.btn{display:inline-block;padding:12px 22px;border-radius:10px;font-weight:600;font-size:15px;border:1.5px solid var(--ink);transition:.15s}
+.btn.primary{background:var(--ink);color:#fff}
+.btn.primary:hover{background:var(--accent);border-color:var(--accent);text-decoration:none}
+.btn.ghost{color:var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:#fff;text-decoration:none}
+.hero{padding:72px 0 56px}
+.hero .grid{display:grid;grid-template-columns:1.35fr .65fr;gap:56px;align-items:center}
+.tag{display:inline-flex;align-items:center;gap:8px;background:#E3F1EC;color:var(--accent);font-weight:600;font-size:14px;padding:6px 12px;border-radius:999px}
+.tag::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.hero h1{font-size:clamp(38px,5.4vw,62px);margin:18px 0 18px}
+.hero h1 span{color:var(--accent)}
+.hero p.lead{font-size:19px;color:var(--ink2);max-width:600px}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.photo{position:relative;justify-self:center}
+.photo img{width:300px;height:300px;object-fit:cover;object-position:center 15%;border-radius:50%;border:6px solid #fff;box-shadow:0 18px 40px rgba(24,35,63,.15);background:#fff}
+.photo::after{content:"";position:absolute;inset:-14px;border-radius:50%;border:2px dashed var(--accent2);opacity:.6;z-index:-1}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:56px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.stat b{display:block;font-family:"Space Grotesk",Inter,system-ui,sans-serif;font-size:30px;color:var(--ink)}
+.stat span{font-size:14px;color:var(--muted)}
+section{padding:64px 0}
+.sec-head{margin-bottom:32px}
+.sec-head .kicker{font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+.sec-head h2{font-size:clamp(28px,3.4vw,40px);margin-top:6px}
+.sec-head p{color:var(--ink2);margin-top:10px;max-width:680px}
+.project{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px;margin-bottom:28px;align-items:center}
+.project:nth-child(even){grid-template-columns:.9fr 1.1fr}
+.project:nth-child(even) .shots{order:2}
+.shots{display:grid;gap:12px}
+.shots img{width:100%;border-radius:10px;border:1px solid var(--line);display:block;background:#fff;cursor:zoom-in}
+.shots .pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.project h3{font-size:25px;margin:6px 0 10px}
+.project .q{color:var(--ink2);font-style:italic;margin-bottom:14px}
+.project ul{padding-left:20px;margin-bottom:16px}
+.project li{margin-bottom:6px}
+.project li b{color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.chip{font-size:13px;background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:4px 11px;color:var(--ink2)}
+.links{display:flex;gap:16px;flex-wrap:wrap;font-weight:600;font-size:15px}
+.label{font-size:13px;font-weight:600;color:var(--accent);text-transform:uppercase;letter-spacing:.08em}
+.apps{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.app{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
+.app h3{font-size:21px;margin:4px 0 8px}
+.app p{color:var(--ink2);margin-bottom:14px}
+.big{font-family:"Space Grotesk",Inter,system-ui,sans-serif;font-size:34px;color:var(--accent);font-weight:700;line-height:1}
+.timeline{border-left:2px solid var(--line);margin-left:8px}
+.job{position:relative;padding:0 0 30px 28px}
+.job::before{content:"";position:absolute;left:-8px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--paper);border:3px solid var(--accent)}
+.job .when{font-size:14px;color:var(--muted)}
+.job h3{font-size:20px}
+.job .org{color:var(--ink2);font-weight:500}
+.job p{color:var(--ink2);margin-top:6px;max-width:760px}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.skill{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.skill h3{font-size:17px;margin-bottom:10px}
+.skill p{font-size:15px;color:var(--ink2)}
+.contact{background:var(--ink);color:#E9ECF3;border-radius:22px;padding:48px;display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:center}
+.contact h2{color:#fff;font-size:clamp(28px,3.4vw,40px)}
+.contact p{margin-top:12px;color:#C3C9D7}
+.contact ul{list-style:none;display:grid;gap:12px}
+.contact a{color:#fff;font-weight:600}
+.contact .btn.primary{background:var(--accent);border-color:var(--accent);margin-top:22px}
+footer{padding:32px 0 48px;color:var(--muted);font-size:14px;text-align:center}
+.lightbox{position:fixed;inset:0;background:rgba(10,14,25,.88);display:none;align-items:center;justify-content:center;z-index:50;padding:24px;cursor:zoom-out}
+.lightbox.on{display:flex}
+.lightbox img{max-width:100%;max-height:100%;border-radius:8px}
+@media (max-width:880px){
+  .nav ul{display:none}
+  .hero .grid,.project,.project:nth-child(even),.contact{grid-template-columns:1fr}
+  .project:nth-child(even) .shots{order:0}
+  .photo{order:-1}.photo img{width:200px;height:200px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .apps,.skills{grid-template-columns:1fr}
+  .contact{padding:32px}
+  .stat b{font-size:23px}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top"><img src="assets/logo.svg" alt="">Ayodele Sodiya</a>
+    <ul>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#apps">Apps</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a class="btn primary" href="assets/Ayodele_Sodiya_CV.pdf" download>Download CV</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <span class="tag">Open to remote roles · Lagos, UTC+1</span>
+        <h1>I turn business data into <span>decisions that pay.</span></h1>
+        <p class="lead">Data Scientist working in Python, SQL, Google BigQuery and machine learning. I find out why a number moved, build models people can trust, and explain the answer in plain language.</p>
+        <div class="ctas">
+          <a class="btn primary" href="#projects">See my projects</a>
+          <a class="btn ghost" href="#contact">Get in touch</a>
+        </div>
+      </div>
+      <div class="photo"><img src="assets/img/ayodele.jpg" alt="Portrait of Ayodele Sodiya"></div>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>£0.98m</b><span>a year estimated from a new loan-collection strategy</span></div>
+      <div class="stat"><b>21% → 12%</b><span>forecast error, cement demand at 30 sites</span></div>
+      <div class="stat"><b>0.993</b><span>macro F1 on 35,000 hotel reviews</span></div>
+      <div class="stat"><b>1,000+</b><span>people trained in data skills in Nigeria and Cameroon</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Data science projects</div>
+      <h2>Real questions, measured answers</h2>
+      <p>Each project starts with a business question and ends with a recommendation. All code, notebooks and reports are public on GitHub.</p>
+    </div>
+
+    <article class="project">
+      <div class="shots">
+        <img src="assets/img/credit-overview.jpg" alt="Credit risk dashboard overview">
+        <img src="assets/img/credit-causes.jpg" alt="Root cause analysis of falling repayment">
+      </div>
+      <div>
+        <div class="label">Consumer lending · Credit risk</div>
+        <h3>Credit default prediction and contact strategy</h3>
+        <p class="q">Why did on-time loan repayment fall 12 points, and who should collectors call first?</p>
+        <ul>
+          <li>Traced the fall to <b>a payment-processor switch and a failing SMS route</b>, and ruled out riskier borrowers.</li>
+          <li>Explainable model finds <b>35% of future defaults</b> in the top quarter of the call list, against 19% today; fairness-tested.</li>
+          <li>A natural experiment showed each day of delay adds about 3 points of default risk; new strategy estimated at <b>£0.98m a year</b>.</li>
+        </ul>
+        <div class="chips"><span class="chip">Python</span><span class="chip">BigQuery</span><span class="chip">scikit-learn</span><span class="chip">Causal inference</span><span class="chip">Fairness</span></div>
+        <div class="links"><a href="https://ayo4280.github.io/oriel-collections-compass/web-dashboard/">Live dashboard →</a><a href="https://github.com/ayo4280/oriel-collections-compass">Code on GitHub →</a></div>
+      </div>
+    </article>
+
+    <article class="project">
+      <div class="shots">
+        <img src="assets/img/cement-kpi.jpg" alt="Current practice versus forecast-driven policy">
+        <img src="assets/img/cement-forecast.jpg" alt="Eight-week demand forecast">
+      </div>
+      <div>
+        <div class="label">Construction · Forecasting</div>
+        <h3>Cement demand forecasting and inventory</h3>
+        <p class="q">How much cement will 30 sites need over the next 8 weeks, and when should each silo be refilled?</p>
+        <ul>
+          <li>Cut forecast error from <b>21.2% to 12.4%</b> across a 2,880-forecast rolling backtest.</li>
+          <li>Reorder points raised pour readiness from <b>70% to 99.6%</b> with 9% less cement delivered.</li>
+          <li>Stock at risk of write-off fell from <b>4,654 tonnes to zero</b>.</li>
+        </ul>
+        <div class="chips"><span class="chip">SARIMAX</span><span class="chip">Random Forest</span><span class="chip">Plotly Dash</span><span class="chip">Inventory simulation</span></div>
+        <div class="links"><a href="https://github.com/ayo4280/mig-cement-demand-forecasting">Code on GitHub →</a></div>
+      </div>
+    </article>
+
+    <article class="project">
+      <div class="shots">
+        <img src="assets/img/hotel-overview.jpg" alt="Hotel guest sentiment overview">
+        <img src="assets/img/hotel-topics.jpg" alt="Topics guests talk about">
+      </div>
+      <div>
+        <div class="label">Hospitality · NLP</div>
+        <h3>Guest experience analytics on 35,000 reviews</h3>
+        <p class="q">What really drives negative reviews across 25 UK hotels?</p>
+        <ul>
+          <li>Fine-tuned BERT to <b>0.993 macro F1</b>; a linear SVM matched it and runs on a CPU in about a second.</li>
+          <li>Found 16 themes with BERTopic: <b>star tier, not hotel or guest type</b>, drives sentiment (33% negative at 3-star vs 18% at 5-star).</li>
+          <li>A 3-star programme would remove about <b>1,319 negative reviews</b> over 18 months.</li>
+        </ul>
+        <div class="chips"><span class="chip">Hugging Face BERT</span><span class="chip">BERTopic</span><span class="chip">MLflow</span><span class="chip">SQL</span></div>
+        <div class="links"><a href="https://github.com/ayo4280/guest-experience-analytics">Code on GitHub →</a></div>
+      </div>
+    </article>
+
+    <article class="project">
+      <div class="shots">
+        <img src="assets/img/retention-overview.jpg" alt="E-commerce retention overview">
+        <img src="assets/img/retention-cohorts.jpg" alt="Customer cohort retention">
+      </div>
+      <div>
+        <div class="label">E-commerce · Customer analytics</div>
+        <h3>Customer retention and segmentation</h3>
+        <p class="q">Why do online shoppers stop coming back, and which ones are worth winning back?</p>
+        <ul>
+          <li>Cohort analysis of 4,339 customers: <b>80% drop off</b> after their first month.</li>
+          <li>Segmented customers with <b>RFM and K-Means</b> to target retention spend.</li>
+          <li>Produced retention KPIs and customer lifetime value (CLV) inputs.</li>
+        </ul>
+        <div class="chips"><span class="chip">Python</span><span class="chip">SQL</span><span class="chip">K-Means</span><span class="chip">Cohort analysis</span></div>
+        <div class="links"><a href="https://github.com/ayo4280/skyrun-customer-retention">Code on GitHub →</a></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="apps">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Production apps for paying clients</div>
+      <h2>I also ship software people use every day</h2>
+    </div>
+    <div class="apps">
+      <div class="app">
+        <div class="big">~200</div><div class="label" style="margin-top:6px">bookings a week</div>
+        <h3>Afriquecon booking platform</h3>
+        <p>Cross-border cargo and bus booking between Nigeria and Cameroon, with instant quotes, seat reservations, online payments, Telegram alerts and an AI trip assistant.</p>
+        <div class="chips"><span class="chip">React</span><span class="chip">TypeScript</span><span class="chip">Supabase</span><span class="chip">LLM API</span></div>
+        <div class="links"><a href="https://github.com/ayo4280/Afriquecon">Code on GitHub →</a></div>
+      </div>
+      <div class="app">
+        <div class="big">2×</div><div class="label" style="margin-top:6px">sales within a month</div>
+        <h3>Lomstel farm-operations platform</h3>
+        <p>Harvest, inventory, orders and logistics in one place for a mushroom farm harvesting up to 10 tonnes a month, plus an AI lead-generation agent.</p>
+        <div class="chips"><span class="chip">Next.js</span><span class="chip">Supabase</span><span class="chip">AI agent</span><span class="chip">n8n</span></div>
+        <div class="links"><a href="https://github.com/ayo4280/Lomstel-mushroom">Code on GitHub →</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Experience</div>
+      <h2>Nearly two decades of working with data and people</h2>
+    </div>
+    <div class="timeline">
+      <div class="job"><div class="when">Jan 2026 – Present · Remote</div><h3>Data Scientist, Work Experience Programme <span class="org">· Amdari (UK)</span></h3><p>Four end-to-end projects to UK client briefs in lending, construction, hospitality and e-commerce, each shipped with data-quality tests, experiment tracking, a report and an executive deck.</p></div>
+      <div class="job"><div class="when">Aug 2025 – Present · Remote</div><h3>Freelance Full-Stack and Automation Developer <span class="org">· Self-employed</span></h3><p>Client platforms and automations, including a Telegram recruitment bot that cut screening from one week to two days and a RAG knowledge assistant for staff.</p></div>
+      <div class="job"><div class="when">Sep 2024 – Dec 2025 · Remote</div><h3>Data Science Fellow <span class="org">· Nebiant Analytics</span></h3><p>Heart-disease risk model that raised detection of at-risk patients from 7% to 55%, and a review classifier tagging complaint types with 78% precision.</p></div>
+      <div class="job"><div class="when">Feb 2019 – Aug 2024</div><h3>Project Manager and Training Lead <span class="org">· Naturewins</span></h3><p>Led 12+ agritech projects and trained 1,000+ people across Nigeria and Cameroon to use Excel to aggregate farm data and improve revenue.</p></div>
+      <div class="job"><div class="when">Dec 2007 – Jan 2019</div><h3>Network Administrator <span class="org">· Petrolink Data Services</span></h3><p>Managed SQL databases holding real-time well-site data and structured operational data for major oil-servicing companies.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <div class="sec-head"><div class="kicker">Toolkit</div><h2>Skills</h2></div>
+    <div class="skills">
+      <div class="skill"><h3>Data and programming</h3><p>Python (pandas, NumPy, scikit-learn), SQL, Google BigQuery, PostgreSQL, Excel</p></div>
+      <div class="skill"><h3>Machine learning</h3><p>Classification, time-series forecasting, Random Forest, K-Means, explainability, fairness testing</p></div>
+      <div class="skill"><h3>NLP and LLMs</h3><p>Hugging Face BERT, BERTopic, TF-IDF, retrieval-augmented generation (RAG)</p></div>
+      <div class="skill"><h3>Statistics</h3><p>A/B testing and power analysis, causal inference, cohort analysis, RFM, customer lifetime value</p></div>
+      <div class="skill"><h3>Visualisation</h3><p>Tableau, Plotly Dash, Matplotlib, Seaborn, executive reports and decks</p></div>
+      <div class="skill"><h3>Engineering</h3><p>Git, MLflow, Great Expectations, TypeScript, React, Next.js, Supabase, n8n</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="contact">
+      <div>
+        <h2>Let's talk about your data.</h2>
+        <p>I'm open to remote Data Scientist and Data Analyst roles. I work in UK and European hours (UTC+1) and write clear updates for distributed teams.</p>
+        <a class="btn primary" href="mailto:ayodelesodiya@gmail.com">Email me</a>
+      </div>
+      <ul>
+        <li>✉️ <a href="mailto:ayodelesodiya@gmail.com">ayodelesodiya@gmail.com</a></li>
+        <li>💼 <a href="https://www.linkedin.com/in/ayodele-sodiya-4b840a314/">LinkedIn</a></li>
+        <li>💻 <a href="https://github.com/ayo4280">github.com/ayo4280</a></li>
+        <li>📄 <a href="assets/Ayodele_Sodiya_CV.pdf" download>Download CV (PDF)</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>© <span id="y"></span> Ayodele Sodiya · Lagos, Nigeria · Remote</footer>
+<div class="lightbox" id="lb"><img alt=""></div>
+<script>
+document.getElementById('y').textContent=new Date().getFullYear();
+const lb=document.getElementById('lb'),li=lb.querySelector('img');
+document.querySelectorAll('.shots img').forEach(i=>i.addEventListener('click',()=>{li.src=i.src;li.alt=i.alt;lb.classList.add('on')}));
+lb.addEventListener('click',()=>lb.classList.remove('on'));
+document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on')});
+</script>
+</body>
+</html>
